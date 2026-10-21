@@ -52,7 +52,7 @@
         I am a <b>Computer Science and Engineering student specializing in AI & ML</b> at A J Institute of Engineering and Technology, Mangaluru.
       </p>
       <ul>
-        <li>🎓 <b>Education:</b> B.E. in CSE (AI & ML) | Expected 2028 (CGPA: 9.33)</li>
+        <li>🎓 <b>Education:</b> B.E. in CSE (AI & ML) | Expected 2028 (CGPA: 9.31)</li>
         <li>🔭 <b>Currently focused on:</b> Full-stack web development, RESTful APIs, and LLM integrations</li>
         <li>💬 <b>Ask me about:</b> React, Node.js, Supabase, Groq API (Llama 3.3), & DBMS</li>
       </ul>
