@@ -20,10 +20,6 @@
 
   <!-- QUICK ACTION BUTTONS & BADGES -->
   <p align="center">
-    <a href="resume.pdf">
-      <img src="https://img.shields.io/badge/📄%20Download-Resume-00F2FE?style=for-the-badge&logoColor=white&color=0d1117" alt="Resume" />
-    </a>
-    &nbsp;
     <a href="mailto:rakshaa1818@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
@@ -52,7 +48,7 @@
         I am a <b>Computer Science and Engineering student specializing in AI & ML</b> at A J Institute of Engineering and Technology, Mangaluru.
       </p>
       <ul>
-        <li>🎓 <b>Education:</b> B.E. in CSE (AI & ML) | Expected 2028 (CGPA: 9.31)</li>
+        <li>🎓 <b>Education:</b> B.E. in CSE (AI & ML) | Expected 2028</li>
         <li>🔭 <b>Currently focused on:</b> Full-stack web development, RESTful APIs, and LLM integrations</li>
         <li>💬 <b>Ask me about:</b> React, Node.js, Supabase, Groq API (Llama 3.3), & DBMS</li>
       </ul>
@@ -123,7 +119,7 @@
     <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rakshaa2006&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=00F2FE&icon_color=00F2FE&text_color=c9d1d9" alt="Raksha's GitHub Stats" />
   </a>
   <a href="https://github.com/rakshaa2006">
-    <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=rakshaa2006&theme=dark&hide_border=true&background=0d1117&ring=00F2FE&fire=00F2FE&currStreakNum=00F2FE" alt="Raksha's GitHub Streak" />
+    <img height="180em" src="https://streak-stats.demolab.com/?user=rakshaa2006&theme=dark&hide_border=true&background=0d1117&ring=00F2FE&fire=00F2FE&currStreakNum=00F2FE" alt="Raksha's GitHub Streak" />
   </a>
 </div>
 
@@ -157,10 +153,9 @@
 <br/>
 
 <div align="center">
-  <img src="https://profile-counter.glitch.me/rakshaa2006/count.svg" alt="Visitor Counter" />
-  <p><small>Profile Views</small></p>
-  
-  <br/>
+  <img src="https://komarev.com/ghpvc/?username=rakshaa2006&label=Profile%20Views&color=0d1117&labelColor=0d1117&style=for-the-badge" alt="Profile Views" />
+
+  <br/><br/>
 
   <a href="#">
     <img src="https://img.shields.io/badge/Back%20To%20Top-%E2%86%91-00F2FE?style=flat-square&color=0d1117" alt="Back to Top" />
